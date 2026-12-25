@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rank-before-embed"
+version = "0.1.0"
+description = "Check whether a hybrid ranking is invariant before encoding the query"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+bench = ["onnxruntime>=1.18", "tokenizers>=0.20"]
+
+[tool.setuptools]
+py-modules = ["rank_before_embed"]

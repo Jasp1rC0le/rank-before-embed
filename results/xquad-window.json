@@ -1,0 +1,125 @@
+{
+  "questions": 1190,
+  "size_histogram": {
+    "8": 80,
+    "3": 166,
+    "1": 38,
+    "6": 175,
+    "5": 270,
+    "10": 22,
+    "4": 242,
+    "2": 72,
+    "9": 9,
+    "14": 5,
+    "7": 75,
+    "17": 10,
+    "15": 11,
+    "11": 5,
+    "13": 10
+  },
+  "included": 1152,
+  "threads": 4,
+  "repeats": 2,
+  "workloads": [
+    {
+      "k": 1,
+      "gap": 0.2,
+      "weight": 0.35,
+      "count": 2304,
+      "mismatches": 0,
+      "skipped": 260,
+      "independent_skipped": 0,
+      "lexical_only_mismatches": 162,
+      "elapsed_full_ms": 6141.64,
+      "elapsed_guarded_ms": 5528.8419,
+      "speedup": 1.1108,
+      "repeat_speedup": [
+        1.11,
+        1.1117
+      ],
+      "mean_ms": [
+        2.6656,
+        2.3997
+      ],
+      "p95_ms": [
+        3.0119,
+        3.019
+      ]
+    },
+    {
+      "k": 3,
+      "gap": 0.3,
+      "weight": 0.35,
+      "count": 2304,
+      "mismatches": 0,
+      "skipped": 0,
+      "independent_skipped": 0,
+      "lexical_only_mismatches": 1052,
+      "elapsed_full_ms": 6213.0048,
+      "elapsed_guarded_ms": 6310.3688,
+      "speedup": 0.9846,
+      "repeat_speedup": [
+        0.9854,
+        0.9838
+      ],
+      "mean_ms": [
+        2.6966,
+        2.7389
+      ],
+      "p95_ms": [
+        3.0881,
+        3.1375
+      ]
+    },
+    {
+      "k": 3,
+      "gap": 0.3,
+      "weight": 0.65,
+      "count": 2304,
+      "mismatches": 0,
+      "skipped": 0,
+      "independent_skipped": 0,
+      "lexical_only_mismatches": 1488,
+      "elapsed_full_ms": 6232.7158,
+      "elapsed_guarded_ms": 6332.5295,
+      "speedup": 0.9842,
+      "repeat_speedup": [
+        0.9847,
+        0.9837
+      ],
+      "mean_ms": [
+        2.7052,
+        2.7485
+      ],
+      "p95_ms": [
+        3.1228,
+        3.1688
+      ]
+    },
+    {
+      "k": 1,
+      "gap": 0.2,
+      "weight": 0.15,
+      "count": 2304,
+      "mismatches": 0,
+      "skipped": 1360,
+      "independent_skipped": 582,
+      "lexical_only_mismatches": 156,
+      "elapsed_full_ms": 6178.2871,
+      "elapsed_guarded_ms": 2618.0935,
+      "speedup": 2.3598,
+      "repeat_speedup": [
+        2.3607,
+        2.359
+      ],
+      "mean_ms": [
+        2.6815,
+        1.1363
+      ],
+      "p95_ms": [
+        3.041,
+        2.9424
+      ]
+    }
+  ]
+}

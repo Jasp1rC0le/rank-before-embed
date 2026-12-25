@@ -1,0 +1,689 @@
+{
+  "groups": 240,
+  "seed": 17941,
+  "repeats": 4,
+  "backend": "CPUExecutionProvider",
+  "threads": 4,
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "onnxruntime": "1.32.0",
+  "tokenizers": "1.0.1",
+  "workloads": [
+    {
+      "k": 1,
+      "gap": 0.2,
+      "weight": 0.35,
+      "total": {
+        "count": 960,
+        "mismatches": 0,
+        "skipped": 372,
+        "independent_skipped": 0,
+        "lexical_only_mismatches": 236,
+        "elapsed_full_ms": 2506.3126,
+        "elapsed_guarded_ms": 1577.9453,
+        "mean_full_ms": 2.6107,
+        "mean_guarded_ms": 1.6437,
+        "p95_full_ms": 2.837,
+        "p95_guarded_ms": 2.8478,
+        "speedup": 1.5883,
+        "repeat_speedup": [
+          1.5972,
+          1.5922,
+          1.5805,
+          1.5832
+        ]
+      },
+      "by_family": {
+        "parallel": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 276,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 4,
+          "elapsed_full_ms": 836.6298,
+          "elapsed_guarded_ms": 128.7921,
+          "mean_full_ms": 2.6145,
+          "mean_guarded_ms": 0.4025,
+          "p95_full_ms": 2.8394,
+          "p95_guarded_ms": 2.6627,
+          "speedup": 6.496,
+          "repeat_speedup": [
+            6.527,
+            6.5525,
+            6.528,
+            6.377
+          ]
+        },
+        "varied": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 96,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 72,
+          "elapsed_full_ms": 836.7815,
+          "elapsed_guarded_ms": 600.7527,
+          "mean_full_ms": 2.6149,
+          "mean_guarded_ms": 1.8774,
+          "p95_full_ms": 2.8324,
+          "p95_guarded_ms": 2.8814,
+          "speedup": 1.3929,
+          "repeat_speedup": [
+            1.3976,
+            1.4014,
+            1.3848,
+            1.3875
+          ]
+        },
+        "ties": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 160,
+          "elapsed_full_ms": 832.9012,
+          "elapsed_guarded_ms": 848.4004,
+          "mean_full_ms": 2.6028,
+          "mean_guarded_ms": 2.6513,
+          "p95_full_ms": 2.836,
+          "p95_guarded_ms": 2.8649,
+          "speedup": 0.9817,
+          "repeat_speedup": [
+            0.9892,
+            0.9795,
+            0.9758,
+            0.9823
+          ]
+        }
+      },
+      "by_n": {
+        "2": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 132,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 32,
+          "elapsed_full_ms": 626.6776,
+          "elapsed_guarded_ms": 291.633,
+          "mean_full_ms": 2.6112,
+          "mean_guarded_ms": 1.2151,
+          "p95_full_ms": 2.8167,
+          "p95_guarded_ms": 2.7404,
+          "speedup": 2.1489,
+          "repeat_speedup": [
+            2.158,
+            2.1651,
+            2.1349,
+            2.1368
+          ]
+        },
+        "4": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 88,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 40,
+          "elapsed_full_ms": 628.086,
+          "elapsed_guarded_ms": 405.2387,
+          "mean_full_ms": 2.617,
+          "mean_guarded_ms": 1.6885,
+          "p95_full_ms": 2.841,
+          "p95_guarded_ms": 2.8298,
+          "speedup": 1.5499,
+          "repeat_speedup": [
+            1.5648,
+            1.5533,
+            1.5395,
+            1.5414
+          ]
+        },
+        "8": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 84,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 72,
+          "elapsed_full_ms": 628.2267,
+          "elapsed_guarded_ms": 420.0907,
+          "mean_full_ms": 2.6176,
+          "mean_guarded_ms": 1.7504,
+          "p95_full_ms": 2.8424,
+          "p95_guarded_ms": 2.8661,
+          "speedup": 1.4955,
+          "repeat_speedup": [
+            1.5068,
+            1.4944,
+            1.4803,
+            1.5
+          ]
+        },
+        "16": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 68,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 92,
+          "elapsed_full_ms": 623.3222,
+          "elapsed_guarded_ms": 460.9829,
+          "mean_full_ms": 2.5972,
+          "mean_guarded_ms": 1.9208,
+          "p95_full_ms": 2.827,
+          "p95_guarded_ms": 2.8697,
+          "speedup": 1.3522,
+          "repeat_speedup": [
+            1.3543,
+            1.3526,
+            1.3534,
+            1.3482
+          ]
+        }
+      }
+    },
+    {
+      "k": 3,
+      "gap": 0.3,
+      "weight": 0.35,
+      "total": {
+        "count": 960,
+        "mismatches": 0,
+        "skipped": 40,
+        "independent_skipped": 0,
+        "lexical_only_mismatches": 372,
+        "elapsed_full_ms": 2286.1719,
+        "elapsed_guarded_ms": 2237.4855,
+        "mean_full_ms": 2.3814,
+        "mean_guarded_ms": 2.3307,
+        "p95_full_ms": 2.6664,
+        "p95_guarded_ms": 2.7127,
+        "speedup": 1.0218,
+        "repeat_speedup": [
+          1.0227,
+          1.0217,
+          1.0214,
+          1.0211
+        ]
+      },
+      "by_family": {
+        "parallel": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 28,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 16,
+          "elapsed_full_ms": 761.2085,
+          "elapsed_guarded_ms": 710.0091,
+          "mean_full_ms": 2.3788,
+          "mean_guarded_ms": 2.2188,
+          "p95_full_ms": 2.6473,
+          "p95_guarded_ms": 2.71,
+          "speedup": 1.0721,
+          "repeat_speedup": [
+            1.0715,
+            1.0751,
+            1.0723,
+            1.0691
+          ]
+        },
+        "varied": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 12,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 152,
+          "elapsed_full_ms": 762.5777,
+          "elapsed_guarded_ms": 749.6006,
+          "mean_full_ms": 2.3831,
+          "mean_guarded_ms": 2.3425,
+          "p95_full_ms": 2.6687,
+          "p95_guarded_ms": 2.7127,
+          "speedup": 1.0173,
+          "repeat_speedup": [
+            1.0165,
+            1.0195,
+            1.0149,
+            1.0181
+          ]
+        },
+        "ties": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 204,
+          "elapsed_full_ms": 762.3856,
+          "elapsed_guarded_ms": 777.8757,
+          "mean_full_ms": 2.3825,
+          "mean_guarded_ms": 2.4309,
+          "p95_full_ms": 2.67,
+          "p95_guarded_ms": 2.7176,
+          "speedup": 0.9801,
+          "repeat_speedup": [
+            0.984,
+            0.9751,
+            0.9812,
+            0.9802
+          ]
+        }
+      },
+      "by_n": {
+        "2": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 20,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 32,
+          "elapsed_full_ms": 570.5342,
+          "elapsed_guarded_ms": 532.817,
+          "mean_full_ms": 2.3772,
+          "mean_guarded_ms": 2.2201,
+          "p95_full_ms": 2.6578,
+          "p95_guarded_ms": 2.6898,
+          "speedup": 1.0708,
+          "repeat_speedup": [
+            1.0701,
+            1.0707,
+            1.0682,
+            1.0744
+          ]
+        },
+        "4": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 8,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 72,
+          "elapsed_full_ms": 571.1642,
+          "elapsed_guarded_ms": 562.0753,
+          "mean_full_ms": 2.3799,
+          "mean_guarded_ms": 2.342,
+          "p95_full_ms": 2.647,
+          "p95_guarded_ms": 2.7103,
+          "speedup": 1.0162,
+          "repeat_speedup": [
+            1.0122,
+            1.019,
+            1.0174,
+            1.0163
+          ]
+        },
+        "8": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 4,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 128,
+          "elapsed_full_ms": 573.9998,
+          "elapsed_guarded_ms": 575.457,
+          "mean_full_ms": 2.3917,
+          "mean_guarded_ms": 2.3977,
+          "p95_full_ms": 2.6788,
+          "p95_guarded_ms": 2.7176,
+          "speedup": 0.9975,
+          "repeat_speedup": [
+            1.0058,
+            0.993,
+            0.9926,
+            0.9979
+          ]
+        },
+        "16": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 8,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 140,
+          "elapsed_full_ms": 570.4737,
+          "elapsed_guarded_ms": 567.1362,
+          "mean_full_ms": 2.377,
+          "mean_guarded_ms": 2.3631,
+          "p95_full_ms": 2.6543,
+          "p95_guarded_ms": 2.7285,
+          "speedup": 1.0059,
+          "repeat_speedup": [
+            1.0054,
+            1.0078,
+            1.0107,
+            0.9995
+          ]
+        }
+      }
+    },
+    {
+      "k": 3,
+      "gap": 0.3,
+      "weight": 0.65,
+      "total": {
+        "count": 960,
+        "mismatches": 0,
+        "skipped": 0,
+        "independent_skipped": 0,
+        "lexical_only_mismatches": 608,
+        "elapsed_full_ms": 2383.1453,
+        "elapsed_guarded_ms": 2422.0899,
+        "mean_full_ms": 2.4824,
+        "mean_guarded_ms": 2.523,
+        "p95_full_ms": 2.6216,
+        "p95_guarded_ms": 2.6646,
+        "speedup": 0.9839,
+        "repeat_speedup": [
+          0.9848,
+          0.9836,
+          0.9858,
+          0.9815
+        ]
+      },
+      "by_family": {
+        "parallel": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 164,
+          "elapsed_full_ms": 789.7549,
+          "elapsed_guarded_ms": 803.5438,
+          "mean_full_ms": 2.468,
+          "mean_guarded_ms": 2.5111,
+          "p95_full_ms": 2.605,
+          "p95_guarded_ms": 2.6398,
+          "speedup": 0.9828,
+          "repeat_speedup": [
+            0.9817,
+            0.9836,
+            0.9822,
+            0.9838
+          ]
+        },
+        "varied": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 228,
+          "elapsed_full_ms": 797.2463,
+          "elapsed_guarded_ms": 810.6134,
+          "mean_full_ms": 2.4914,
+          "mean_guarded_ms": 2.5332,
+          "p95_full_ms": 2.6347,
+          "p95_guarded_ms": 2.6741,
+          "speedup": 0.9835,
+          "repeat_speedup": [
+            0.9866,
+            0.9841,
+            0.986,
+            0.9774
+          ]
+        },
+        "ties": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 216,
+          "elapsed_full_ms": 796.1441,
+          "elapsed_guarded_ms": 807.9327,
+          "mean_full_ms": 2.488,
+          "mean_guarded_ms": 2.5248,
+          "p95_full_ms": 2.636,
+          "p95_guarded_ms": 2.6654,
+          "speedup": 0.9854,
+          "repeat_speedup": [
+            0.9859,
+            0.9831,
+            0.9893,
+            0.9833
+          ]
+        }
+      },
+      "by_n": {
+        "2": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 60,
+          "elapsed_full_ms": 595.1233,
+          "elapsed_guarded_ms": 604.1408,
+          "mean_full_ms": 2.4797,
+          "mean_guarded_ms": 2.5173,
+          "p95_full_ms": 2.6172,
+          "p95_guarded_ms": 2.6652,
+          "speedup": 0.9851,
+          "repeat_speedup": [
+            0.9855,
+            0.9837,
+            0.9835,
+            0.9876
+          ]
+        },
+        "4": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 160,
+          "elapsed_full_ms": 593.0018,
+          "elapsed_guarded_ms": 602.8844,
+          "mean_full_ms": 2.4708,
+          "mean_guarded_ms": 2.512,
+          "p95_full_ms": 2.6053,
+          "p95_guarded_ms": 2.6427,
+          "speedup": 0.9836,
+          "repeat_speedup": [
+            0.982,
+            0.9852,
+            0.9886,
+            0.9787
+          ]
+        },
+        "8": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 200,
+          "elapsed_full_ms": 598.1261,
+          "elapsed_guarded_ms": 607.8751,
+          "mean_full_ms": 2.4922,
+          "mean_guarded_ms": 2.5328,
+          "p95_full_ms": 2.636,
+          "p95_guarded_ms": 2.6646,
+          "speedup": 0.984,
+          "repeat_speedup": [
+            0.9818,
+            0.9855,
+            0.9868,
+            0.9818
+          ]
+        },
+        "16": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 188,
+          "elapsed_full_ms": 596.8941,
+          "elapsed_guarded_ms": 607.1897,
+          "mean_full_ms": 2.4871,
+          "mean_guarded_ms": 2.53,
+          "p95_full_ms": 2.6271,
+          "p95_guarded_ms": 2.6657,
+          "speedup": 0.983,
+          "repeat_speedup": [
+            0.9897,
+            0.9801,
+            0.9845,
+            0.9779
+          ]
+        }
+      }
+    },
+    {
+      "k": 1,
+      "gap": 0.2,
+      "weight": 0.15,
+      "total": {
+        "count": 960,
+        "mismatches": 0,
+        "skipped": 480,
+        "independent_skipped": 60,
+        "lexical_only_mismatches": 236,
+        "elapsed_full_ms": 2378.3125,
+        "elapsed_guarded_ms": 1227.5022,
+        "mean_full_ms": 2.4774,
+        "mean_guarded_ms": 1.2786,
+        "p95_full_ms": 2.5526,
+        "p95_guarded_ms": 2.573,
+        "speedup": 1.9375,
+        "repeat_speedup": [
+          1.9333,
+          1.9416,
+          1.9452,
+          1.9301
+        ]
+      },
+      "by_family": {
+        "parallel": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 280,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 4,
+          "elapsed_full_ms": 792.7045,
+          "elapsed_guarded_ms": 112.1504,
+          "mean_full_ms": 2.4772,
+          "mean_guarded_ms": 0.3505,
+          "p95_full_ms": 2.5526,
+          "p95_guarded_ms": 2.5239,
+          "speedup": 7.0682,
+          "repeat_speedup": [
+            7.063,
+            7.0546,
+            7.1818,
+            6.9764
+          ]
+        },
+        "varied": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 200,
+          "independent_skipped": 60,
+          "lexical_only_mismatches": 72,
+          "elapsed_full_ms": 793.9076,
+          "elapsed_guarded_ms": 310.6909,
+          "mean_full_ms": 2.481,
+          "mean_guarded_ms": 0.9709,
+          "p95_full_ms": 2.5649,
+          "p95_guarded_ms": 2.5811,
+          "speedup": 2.5553,
+          "repeat_speedup": [
+            2.5484,
+            2.5675,
+            2.5618,
+            2.5437
+          ]
+        },
+        "ties": {
+          "count": 320,
+          "mismatches": 0,
+          "skipped": 0,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 160,
+          "elapsed_full_ms": 791.7004,
+          "elapsed_guarded_ms": 804.6609,
+          "mean_full_ms": 2.4741,
+          "mean_guarded_ms": 2.5146,
+          "p95_full_ms": 2.5373,
+          "p95_guarded_ms": 2.5906,
+          "speedup": 0.9839,
+          "repeat_speedup": [
+            0.9819,
+            0.9864,
+            0.9853,
+            0.9819
+          ]
+        }
+      },
+      "by_n": {
+        "2": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 144,
+          "independent_skipped": 48,
+          "lexical_only_mismatches": 32,
+          "elapsed_full_ms": 593.5991,
+          "elapsed_guarded_ms": 246.1619,
+          "mean_full_ms": 2.4733,
+          "mean_guarded_ms": 1.0257,
+          "p95_full_ms": 2.5499,
+          "p95_guarded_ms": 2.5616,
+          "speedup": 2.4114,
+          "repeat_speedup": [
+            2.3941,
+            2.4225,
+            2.4202,
+            2.4092
+          ]
+        },
+        "4": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 132,
+          "independent_skipped": 12,
+          "lexical_only_mismatches": 40,
+          "elapsed_full_ms": 594.8308,
+          "elapsed_guarded_ms": 276.0898,
+          "mean_full_ms": 2.4785,
+          "mean_guarded_ms": 1.1504,
+          "p95_full_ms": 2.5535,
+          "p95_guarded_ms": 2.5559,
+          "speedup": 2.1545,
+          "repeat_speedup": [
+            2.1439,
+            2.1628,
+            2.1591,
+            2.1521
+          ]
+        },
+        "8": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 108,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 72,
+          "elapsed_full_ms": 595.4708,
+          "elapsed_guarded_ms": 337.4217,
+          "mean_full_ms": 2.4811,
+          "mean_guarded_ms": 1.4059,
+          "p95_full_ms": 2.5527,
+          "p95_guarded_ms": 2.5797,
+          "speedup": 1.7648,
+          "repeat_speedup": [
+            1.7709,
+            1.7628,
+            1.7736,
+            1.7519
+          ]
+        },
+        "16": {
+          "count": 240,
+          "mismatches": 0,
+          "skipped": 96,
+          "independent_skipped": 0,
+          "lexical_only_mismatches": 92,
+          "elapsed_full_ms": 594.4118,
+          "elapsed_guarded_ms": 367.8288,
+          "mean_full_ms": 2.4767,
+          "mean_guarded_ms": 1.5326,
+          "p95_full_ms": 2.5506,
+          "p95_guarded_ms": 2.5906,
+          "speedup": 1.616,
+          "repeat_speedup": [
+            1.6146,
+            1.6188,
+            1.6232,
+            1.6075
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "questions": 1152,
+  "repeats": 2,
+  "threads": 4,
+  "comparisons": [
+    {
+      "full": {
+        "count": 2304,
+        "omitted": 0,
+        "mismatches": 0,
+        "mean_ms": 1.6656,
+        "p95_ms": 2.0617,
+        "sum_ms": 3837.5056
+      },
+      "independent": {
+        "count": 2304,
+        "omitted": 582,
+        "mismatches": 0,
+        "mean_ms": 1.2553,
+        "p95_ms": 1.9872,
+        "sum_ms": 2892.1858
+      },
+      "paired": {
+        "count": 2304,
+        "omitted": 1358,
+        "mismatches": 0,
+        "mean_ms": 0.7291,
+        "p95_ms": 1.9328,
+        "sum_ms": 1679.7482
+      },
+      "weight": 0.15,
+      "speedup_over_full": 2.2846,
+      "speedup_over_intervals": 1.7218,
+      "paired_question_bootstrap_95": {
+        "full": [
+          2.1433,
+          2.4598
+        ],
+        "independent": [
+          1.6272,
+          1.8359
+        ]
+      }
+    },
+    {
+      "full": {
+        "count": 2304,
+        "omitted": 0,
+        "mismatches": 0,
+        "mean_ms": 1.6301,
+        "p95_ms": 1.9929,
+        "sum_ms": 3755.8417
+      },
+      "independent": {
+        "count": 2304,
+        "omitted": 38,
+        "mismatches": 0,
+        "mean_ms": 1.6082,
+        "p95_ms": 1.9835,
+        "sum_ms": 3705.3679
+      },
+      "paired": {
+        "count": 2304,
+        "omitted": 802,
+        "mismatches": 0,
+        "mean_ms": 1.1027,
+        "p95_ms": 1.9437,
+        "sum_ms": 2540.6906
+      },
+      "weight": 0.25,
+      "speedup_over_full": 1.4783,
+      "speedup_over_intervals": 1.4584,
+      "paired_question_bootstrap_95": {
+        "full": [
+          1.4213,
+          1.5462
+        ],
+        "independent": [
+          1.403,
+          1.524
+        ]
+      }
+    },
+    {
+      "full": {
+        "count": 2304,
+        "omitted": 0,
+        "mismatches": 0,
+        "mean_ms": 1.6242,
+        "p95_ms": 1.9495,
+        "sum_ms": 3742.263
+      },
+      "independent": {
+        "count": 2304,
+        "omitted": 0,
+        "mismatches": 0,
+        "mean_ms": 1.6265,
+        "p95_ms": 1.9591,
+        "sum_ms": 3747.4487
+      },
+      "paired": {
+        "count": 2304,
+        "omitted": 260,
+        "mismatches": 0,
+        "mean_ms": 1.4848,
+        "p95_ms": 1.9679,
+        "sum_ms": 3420.8649
+      },
+      "weight": 0.35,
+      "speedup_over_full": 1.094,
+      "speedup_over_intervals": 1.0955,
+      "paired_question_bootstrap_95": {
+        "full": [
+          1.0702,
+          1.1199
+        ],
+        "independent": [
+          1.0732,
+          1.1201
+        ]
+      }
+    },
+    {
+      "full": {
+        "count": 2304,
+        "omitted": 0,
+        "mismatches": 0,
+        "mean_ms": 1.6446,
+        "p95_ms": 1.9765,
+        "sum_ms": 3789.1657
+      },
+      "independent": {
+        "count": 2304,
+        "omitted": 0,
+        "mismatches": 0,
+        "mean_ms": 1.6487,
+        "p95_ms": 1.9735,
+        "sum_ms": 3798.5378
+      },
+      "paired": {
+        "count": 2304,
+        "omitted": 4,
+        "mismatches": 0,
+        "mean_ms": 1.6843,
+        "p95_ms": 2.007,
+        "sum_ms": 3880.7379
+      },
+      "weight": 0.5,
+      "speedup_over_full": 0.9764,
+      "speedup_over_intervals": 0.9788,
+      "paired_question_bootstrap_95": {
+        "full": [
+          0.9725,
+          0.9807
+        ],
+        "independent": [
+          0.9755,
+          0.9828
+        ]
+      }
+    }
+  ],
+  "platform": "macOS arm64",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "onnxruntime": "1.32.0",
+  "tokenizers": "1.0.1",
+  "backend": "CPUExecutionProvider"
+}
